@@ -24,7 +24,7 @@ Translate the following into statements of propositional logic:
 
 If I do not study, then I will only pass the course if the professor accepts bribes.
 
-$\neg p \rightarrow (r\rightarrow q)$
+$\neg p \rightarrow (q\rightarrow r)$
 
 If the professor accepts bribes, then I do not study.
 
