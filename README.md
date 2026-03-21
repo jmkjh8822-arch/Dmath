@@ -1,5 +1,5 @@
 # Dmath
-\(P /wedge Q /rightarrow R\)
+\(P /wedge Q\)
 
 
 
